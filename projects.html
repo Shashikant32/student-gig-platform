@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Browse Gigs — Funngro | Paid Projects for Students</title>
+  <meta name="description" content="Browse 10,000+ paid gig opportunities for students across India. Filter by category, pay rate, and deadline. Apply in one click and start earning today." />
+  <meta name="keywords" content="student gigs, paid projects, freelance India, earn online, content writing jobs, design gigs, coding projects, social media jobs" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Browse Gigs — Funngro | 10,000+ Paid Projects" />
+  <meta property="og:description" content="Find your perfect gig from 10,000+ verified paid projects for students across India." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://funngro.com/projects.html" />
+  <link rel="canonical" href="https://funngro.com/projects.html" />
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .active-page { color: var(--orange) !important; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.svg" alt="Funngro" width="160" height="36" /></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active-page">Browse Gigs</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#how-it-works">How It Works</a></li>
+      <li><a href="index.html#testimonials">Reviews</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn btn-outline btn-sm">Log In</a>
+      <a href="#" class="btn btn-primary btn-sm">Join Free →</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="projects.html">💼 Browse Gigs</a>
+    <a href="services.html">⚙️ Services</a>
+    <a href="index.html#how-it-works">📋 How It Works</a>
+    <a href="index.html#testimonials">⭐ Reviews</a>
+    <div style="display:flex;gap:.75rem;margin-top:.5rem;">
+      <a href="#" class="btn btn-outline" style="flex:1;justify-content:center;">Log In</a>
+      <a href="#" class="btn btn-primary" style="flex:1;justify-content:center;">Join Free</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">💼 Gig Marketplace</span>
+      <h1 class="section-title">Browse <span class="gradient-text">10,000+ Gigs</span></h1>
+      <p class="section-desc">Verified paid projects updated daily. Filter by your skills and start applying.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span style="color:var(--orange);">Browse Gigs</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <div class="filter-layout">
+
+        <!-- FILTER SIDEBAR -->
+        <aside class="filter-sidebar">
+          <!-- Search -->
+          <div class="filter-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" placeholder="Search gigs..." aria-label="Search gigs" />
+          </div>
+
+          <!-- Category -->
+          <div class="filter-card">
+            <div class="filter-title">📂 Category</div>
+            <label class="filter-option"><input type="checkbox" value="content" /> <label>Content Writing</label></label>
+            <label class="filter-option"><input type="checkbox" value="design" /> <label>Graphic Design</label></label>
+            <label class="filter-option"><input type="checkbox" value="coding" /> <label>Web &amp; Coding</label></label>
+            <label class="filter-option"><input type="checkbox" value="social" /> <label>Social Media</label></label>
+            <label class="filter-option"><input type="checkbox" value="data" /> <label>Data &amp; Research</label></label>
+            <label class="filter-option"><input type="checkbox" value="video" /> <label>Video Editing</label></label>
+            <label class="filter-option"><input type="checkbox" value="marketing" /> <label>Digital Marketing</label></label>
+            <label class="filter-option"><input type="checkbox" value="translation" /> <label>Translation</label></label>
+          </div>
+
+          <!-- Pay Range -->
+          <div class="filter-card">
+            <div class="filter-title">💰 Pay Range (₹)</div>
+            <input type="range" class="range-slider" min="500" max="50000" value="25000" aria-label="Max pay" />
+            <div class="range-values"><span>₹500</span><span>₹50,000+</span></div>
+          </div>
+
+          <!-- Duration -->
+          <div class="filter-card">
+            <div class="filter-title">⏱ Duration</div>
+            <label class="filter-option"><input type="checkbox" value="1day" /> <label>1 Day</label></label>
+            <label class="filter-option"><input type="checkbox" value="3days" /> <label>2–3 Days</label></label>
+            <label class="filter-option"><input type="checkbox" value="1week" /> <label>1 Week</label></label>
+            <label class="filter-option"><input type="checkbox" value="2weeks" /> <label>2 Weeks</label></label>
+            <label class="filter-option"><input type="checkbox" value="1month" /> <label>1 Month</label></label>
+            <label class="filter-option"><input type="checkbox" value="ongoing" /> <label>Ongoing</label></label>
+          </div>
+
+          <!-- Skill Level -->
+          <div class="filter-card">
+            <div class="filter-title">🎯 Skill Level</div>
+            <label class="filter-option"><input type="checkbox" value="beginner" /> <label>Beginner</label></label>
+            <label class="filter-option"><input type="checkbox" value="intermediate" /> <label>Intermediate</label></label>
+            <label class="filter-option"><input type="checkbox" value="advanced" /> <label>Advanced</label></label>
+          </div>
+
+          <button class="btn btn-primary" style="width:100%;" onclick="alert('Filters applied!')">Apply Filters</button>
+        </aside>
+
+        <!-- GIGS GRID -->
+        <div>
+          <div class="gigs-header">
+            <p>Showing <strong>10,247</strong> gigs</p>
+            <select class="sort-select" aria-label="Sort gigs">
+              <option>Sort: Most Recent</option>
+              <option>Sort: Highest Pay</option>
+              <option>Sort: Deadline Soon</option>
+              <option>Sort: Most Applied</option>
+            </select>
+          </div>
+
+          <div class="projects-gigs-grid">
+
+            <!-- Gig 1 -->
+            <div class="gig-card" data-search="content writing blog seo articles" data-category="content" data-aos>
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#fff7ed,#fed7aa);">✍️<span class="gig-badge badge-hot">🔥 Hot</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Content Writing</span>
+                <h3 class="gig-title">Write 10 SEO Blog Posts on Health & Wellness</h3>
+                <p class="gig-company">📍 HealthFirst Media · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">SEO Writing</span><span class="gig-tag">Health</span><span class="gig-tag">Research</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹8,000</span>
+                  <span class="gig-deadline">⏱ 7 days</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="Health Blog Posts">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 2 -->
+            <div class="gig-card" data-search="graphic design logo branding social media" data-category="design" data-aos data-aos-delay="50">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe);">🎨<span class="gig-badge badge-new">✨ New</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Graphic Design</span>
+                <h3 class="gig-title">Design Complete Brand Identity for EdTech Startup</h3>
+                <p class="gig-company">📍 EduRise · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">Logo</span><span class="gig-tag">Brand Guide</span><span class="gig-tag">Figma</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹25,000</span>
+                  <span class="gig-deadline">⏱ 10 days</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="Brand Identity Design">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 3 -->
+            <div class="gig-card" data-search="web development react javascript html css" data-category="coding" data-aos data-aos-delay="100">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0);">💻<span class="gig-badge badge-featured">⭐ Featured</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Web Development</span>
+                <h3 class="gig-title">Build E-Commerce Website with Payment Gateway</h3>
+                <p class="gig-company">📍 ShopNest · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">React</span><span class="gig-tag">Node.js</span><span class="gig-tag">Razorpay</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹45,000</span>
+                  <span class="gig-deadline">⏱ 21 days</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="E-Commerce Website">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 4 -->
+            <div class="gig-card" data-search="social media instagram linkedin content management" data-category="social" data-aos data-aos-delay="150">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#fef9c3,#fde68a);">📱<span class="gig-badge badge-hot">🔥 Hot</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Social Media</span>
+                <h3 class="gig-title">Social Media Manager for Fashion Brand (3 Months)</h3>
+                <p class="gig-company">📍 StyleStreet India · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">Instagram</span><span class="gig-tag">Pinterest</span><span class="gig-tag">Reels</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹18,000/mo</span>
+                  <span class="gig-deadline">⏱ Ongoing</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="Fashion Brand Social Media">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 5 -->
+            <div class="gig-card" data-search="data entry excel research analysis survey" data-category="data" data-aos data-aos-delay="200">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#e0f2fe,#bae6fd);">📊<span class="gig-badge badge-new">✨ New</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Data &amp; Research</span>
+                <h3 class="gig-title">Survey Analysis for Consumer Behavior Study</h3>
+                <p class="gig-company">📍 MarketMind Analytics · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">Excel</span><span class="gig-tag">SPSS</span><span class="gig-tag">Report Writing</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹9,500</span>
+                  <span class="gig-deadline">⏱ 5 days</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="Survey Analysis">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 6 -->
+            <div class="gig-card" data-search="video editing youtube reels shorts premiere" data-category="video" data-aos data-aos-delay="250">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8);">🎬<span class="gig-badge badge-featured">⭐ Featured</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Video Editing</span>
+                <h3 class="gig-title">Edit Weekly YouTube Videos for Finance Channel</h3>
+                <p class="gig-company">📍 MoneyWise Channel · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">Premiere Pro</span><span class="gig-tag">Thumbnails</span><span class="gig-tag">SEO</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹12,000/mo</span>
+                  <span class="gig-deadline">⏱ Ongoing</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="YouTube Video Editing">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 7 -->
+            <div class="gig-card" data-search="digital marketing seo google ads facebook campaign" data-category="marketing" data-aos data-aos-delay="300">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#f0fdf4,#bbf7d0);">📈<span class="gig-badge badge-hot">🔥 Hot</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Digital Marketing</span>
+                <h3 class="gig-title">Run Google &amp; Meta Ads for D2C Brand</h3>
+                <p class="gig-company">📍 NatureBrew · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">Google Ads</span><span class="gig-tag">Meta Ads</span><span class="gig-tag">ROAS</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹20,000/mo</span>
+                  <span class="gig-deadline">⏱ Ongoing</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="D2C Ads Campaign">Apply Now →</button>
+              </div>
+            </div>
+
+            <!-- Gig 8 -->
+            <div class="gig-card" data-search="translation hindi english regional language" data-category="translation" data-aos data-aos-delay="350">
+              <div class="gig-thumbnail" style="background:linear-gradient(135deg,#fef3c7,#fde68a);">🌐<span class="gig-badge badge-new">✨ New</span></div>
+              <div class="gig-body">
+                <span class="gig-category">Translation</span>
+                <h3 class="gig-title">Translate 50 Product Descriptions — English to Hindi</h3>
+                <p class="gig-company">📍 Flipkart Partner · Remote</p>
+                <div class="gig-tags"><span class="gig-tag">English → Hindi</span><span class="gig-tag">E-Commerce</span></div>
+                <div class="gig-footer">
+                  <span class="gig-pay">₹5,000</span>
+                  <span class="gig-deadline">⏱ 3 days</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:.75rem;" data-apply="Hindi Translation">Apply Now →</button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- PAGINATION -->
+          <div class="pagination">
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn">4</button>
+            <button class="page-btn">5</button>
+            <span style="display:flex;align-items:center;padding:0 .5rem;color:var(--gray);">...</span>
+            <button class="page-btn">24</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html"><img src="images/logo.svg" alt="Funngro" width="150" height="34" loading="lazy" /></a>
+          <p>India's #1 student gig platform. Real projects, real money. Start earning today.</p>
+          <div class="footer-socials">
+            <div class="social-btn">📸</div><div class="social-btn">💼</div>
+            <div class="social-btn">🐦</div><div class="social-btn">▶️</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>For Students</h4>
+          <ul>
+            <li><a href="projects.html">Browse Gigs</a></li>
+            <li><a href="#">Create Profile</a></li>
+            <li><a href="#">Skill Tests</a></li>
+            <li><a href="#">Leaderboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Companies</h4>
+          <ul>
+            <li><a href="services.html">Post a Gig</a></li>
+            <li><a href="#">Find Talent</a></li>
+            <li><a href="services.html#pricing">Pricing</a></li>
+            <li><a href="#">Enterprise</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Funngro</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Funngro Technologies Pvt. Ltd.</p>
+        <p>Made with ❤️Shashikant{codershashi}</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="scrollTop" title="Back to top">↑</div>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

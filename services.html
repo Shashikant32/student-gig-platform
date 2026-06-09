@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Services — Funngro | Hire Student Talent or Find Paid Gigs</title>
+  <meta name="description" content="Funngro services for students and companies. Find paid gigs in content, design, coding and more. Companies: access India's largest pool of verified student talent. Plans starting free." />
+  <meta name="keywords" content="hire student freelancers India, post gig project, content writing service, design service, student talent, Funngro plans pricing" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Services — Funngro | For Students &amp; Companies" />
+  <meta property="og:description" content="Students: find paid gigs. Companies: hire verified student talent. Flexible pricing plans to suit every need." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://funngro.com/services.html" />
+  <link rel="canonical" href="https://funngro.com/services.html" />
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .active-page { color: var(--orange) !important; }
+    .company-benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+      margin-top: 2rem;
+    }
+    .company-benefit-card {
+      background: white;
+      border: 1.5px solid #f1f5f9;
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      transition: all .3s;
+    }
+    .company-benefit-card:hover {
+      border-color: var(--purple);
+      box-shadow: var(--shadow-purple);
+      transform: translateY(-4px);
+    }
+    .company-benefit-icon { font-size: 2.25rem; margin-bottom: 1rem; display: block; }
+    .company-benefit-title { font-size: 1.05rem; font-weight: 700; margin-bottom: .5rem; }
+    .company-benefit-desc { font-size: .875rem; color: var(--gray); line-height: 1.6; }
+    @media (max-width: 768px) {
+      .company-benefits-grid { grid-template-columns: 1fr; }
+    }
+    .post-form {
+      background: white;
+      border: 1.5px solid #f1f5f9;
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      max-width: 680px;
+      margin: 3rem auto 0;
+    }
+    .form-group { margin-bottom: 1.25rem; }
+    .form-group label { display: block; font-size: .875rem; font-weight: 600; margin-bottom: .5rem; color: var(--dark); }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: .7rem 1rem;
+      border: 1.5px solid #e2e8f0;
+      border-radius: var(--radius-sm);
+      font-size: .9rem;
+      font-family: inherit;
+      color: var(--dark);
+      background: white;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { border-color: var(--orange); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    @media (max-width: 480px) { .form-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.svg" alt="Funngro" width="160" height="36" /></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Browse Gigs</a></li>
+      <li><a href="services.html" class="active-page">Services</a></li>
+      <li><a href="index.html#how-it-works">How It Works</a></li>
+      <li><a href="index.html#testimonials">Reviews</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn btn-outline btn-sm">Log In</a>
+      <a href="#" class="btn btn-primary btn-sm">Join Free →</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="projects.html">💼 Browse Gigs</a>
+    <a href="services.html">⚙️ Services</a>
+    <a href="index.html#how-it-works">📋 How It Works</a>
+    <a href="index.html#testimonials">⭐ Reviews</a>
+    <div style="display:flex;gap:.75rem;margin-top:.5rem;">
+      <a href="#" class="btn btn-outline" style="flex:1;justify-content:center;">Log In</a>
+      <a href="#" class="btn btn-primary" style="flex:1;justify-content:center;">Join Free</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">⚙️ Our Services</span>
+      <h1 class="section-title">The Platform That Works <br /><span class="gradient-text">For Everyone</span></h1>
+      <p class="section-desc">Whether you're a student looking for paid gigs, or a company looking for fresh talent — Funngro has exactly what you need.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span style="color:var(--orange);">Services</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ============ TAB SWITCHER ============ -->
+    <section>
+      <div class="container">
+        <div class="tab-switcher">
+          <button class="tab-btn active" data-tab="students-tab">👩‍🎓 For Students</button>
+          <button class="tab-btn" data-tab="companies-tab">🏢 For Companies</button>
+        </div>
+
+        <!-- STUDENTS TAB -->
+        <div id="students-tab" class="tab-content active">
+          <div class="text-center" style="margin-bottom:2.5rem;" data-aos>
+            <h2 class="section-title">Everything You Need to <span class="gradient-text">Earn More</span></h2>
+            <p class="section-desc">Funngro gives students the tools, projects, and community to build real income and career experience simultaneously.</p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card" data-aos data-aos-delay="50">
+              <span class="service-icon">📝</span>
+              <h3 class="service-title">Content &amp; Writing</h3>
+              <p class="service-desc">Earn writing blogs, articles, product descriptions, email campaigns, and social media copy for real brands.</p>
+              <ul class="service-list">
+                <li>SEO Blog Writing</li>
+                <li>Copywriting &amp; Ad Copy</li>
+                <li>Email Newsletters</li>
+                <li>Product Descriptions</li>
+                <li>Scriptwriting</li>
+              </ul>
+              <a href="projects.html?cat=content" class="btn btn-outline" style="margin-top:1.25rem;width:100%;justify-content:center;">Browse Writing Gigs →</a>
+            </div>
+
+            <div class="service-card" data-aos data-aos-delay="100">
+              <span class="service-icon">🎨</span>
+              <h3 class="service-title">Design &amp; Creative</h3>
+              <p class="service-desc">Turn your Canva, Figma, or Photoshop skills into income. Design logos, social kits, UI, and marketing materials.</p>
+              <ul class="service-list">
+                <li>Logo &amp; Brand Identity</li>
+                <li>Social Media Graphics</li>
+                <li>UI/UX Design</li>
+                <li>Presentation Design</li>
+                <li>Illustration</li>
+              </ul>
+              <a href="projects.html?cat=design" class="btn btn-outline" style="margin-top:1.25rem;width:100%;justify-content:center;">Browse Design Gigs →</a>
+            </div>
+
+            <div class="service-card" data-aos data-aos-delay="150">
+              <span class="service-icon">💻</span>
+              <h3 class="service-title">Tech &amp; Development</h3>
+              <p class="service-desc">Build websites, apps, and tools. From landing pages to full-stack projects — your coding skills are in high demand.</p>
+              <ul class="service-list">
+                <li>Website Development</li>
+                <li>Mobile App Development</li>
+                <li>WordPress &amp; Shopify</li>
+                <li>API Integration</li>
+                <li>Bug Fixing</li>
+              </ul>
+              <a href="projects.html?cat=coding" class="btn btn-outline" style="margin-top:1.25rem;width:100%;justify-content:center;">Browse Dev Gigs →</a>
+            </div>
+
+            <div class="service-card" data-aos data-aos-delay="200">
+              <span class="service-icon">📱</span>
+              <h3 class="service-title">Social Media</h3>
+              <p class="service-desc">Help brands grow on Instagram, LinkedIn, and YouTube. Manage accounts, create content calendars, and drive engagement.</p>
+              <ul class="service-list">
+                <li>Account Management</li>
+                <li>Content Creation</li>
+                <li>Reel &amp; Short Videos</li>
+                <li>Influencer Outreach</li>
+                <li>Analytics Reports</li>
+              </ul>
+              <a href="projects.html?cat=social" class="btn btn-outline" style="margin-top:1.25rem;width:100%;justify-content:center;">Browse Social Gigs →</a>
+            </div>
+
+            <div class="service-card" data-aos data-aos-delay="250">
+              <span class="service-icon">📊</span>
+              <h3 class="service-title">Data &amp; Research</h3>
+              <p class="service-desc">Companies need data analysts and researchers. Use Excel, Python, or Google Sheets to turn raw data into insights.</p>
+              <ul class="service-list">
+                <li>Market Research</li>
+                <li>Data Entry &amp; Cleaning</li>
+                <li>Survey Analysis</li>
+                <li>Competitor Analysis</li>
+                <li>Lead Generation</li>
+              </ul>
+              <a href="projects.html?cat=data" class="btn btn-outline" style="margin-top:1.25rem;width:100%;justify-content:center;">Browse Data Gigs →</a>
+            </div>
+
+            <div class="service-card" data-aos data-aos-delay="300">
+              <span class="service-icon">🎬</span>
+              <h3 class="service-title">Video &amp; Audio</h3>
+              <p class="service-desc">The video economy is booming. Edit YouTube videos, create short-form content, or produce podcasts for creators and brands.</p>
+              <ul class="service-list">
+                <li>YouTube Video Editing</li>
+                <li>Reels &amp; Shorts</li>
+                <li>Motion Graphics</li>
+                <li>Podcast Editing</li>
+                <li>Voice-overs</li>
+              </ul>
+              <a href="projects.html?cat=video" class="btn btn-outline" style="margin-top:1.25rem;width:100%;justify-content:center;">Browse Video Gigs →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPANIES TAB -->
+        <div id="companies-tab" class="tab-content">
+          <div class="text-center" style="margin-bottom:2.5rem;" data-aos>
+            <h2 class="section-title">Hire <span class="gradient-text">Top Student Talent</span> Fast</h2>
+            <p class="section-desc">Access India's largest pool of verified, skilled student freelancers. Get quality work done at 60% lower cost vs agencies.</p>
+          </div>
+
+          <div class="company-benefits-grid">
+            <div class="company-benefit-card" data-aos data-aos-delay="50">
+              <span class="company-benefit-icon">⚡</span>
+              <h3 class="company-benefit-title">Fast Turnaround</h3>
+              <p class="company-benefit-desc">Post a gig and receive qualified applications within 2 hours. Our matching algorithm finds the right talent instantly.</p>
+            </div>
+            <div class="company-benefit-card" data-aos data-aos-delay="100">
+              <span class="company-benefit-icon">✅</span>
+              <h3 class="company-benefit-title">Pre-Vetted Students</h3>
+              <p class="company-benefit-desc">All students are verified via their college IDs. Profiles include portfolios, skill test scores, and completion rates.</p>
+            </div>
+            <div class="company-benefit-card" data-aos data-aos-delay="150">
+              <span class="company-benefit-icon">💰</span>
+              <h3 class="company-benefit-title">Pay Only on Approval</h3>
+              <p class="company-benefit-desc">Milestone-based payments. Review the work, request revisions, then release payment when you're 100% satisfied.</p>
+            </div>
+            <div class="company-benefit-card" data-aos data-aos-delay="200">
+              <span class="company-benefit-icon">🔒</span>
+              <h3 class="company-benefit-title">IP &amp; NDA Protected</h3>
+              <p class="company-benefit-desc">Built-in NDA templates and IP ownership clauses. Your work and data is always protected on our platform.</p>
+            </div>
+            <div class="company-benefit-card" data-aos data-aos-delay="250">
+              <span class="company-benefit-icon">🎯</span>
+              <h3 class="company-benefit-title">Skill-Based Matching</h3>
+              <p class="company-benefit-desc">Our AI matches your brief with students who have the right skills, availability, and past work in your exact niche.</p>
+            </div>
+            <div class="company-benefit-card" data-aos data-aos-delay="300">
+              <span class="company-benefit-icon">📊</span>
+              <h3 class="company-benefit-title">Analytics Dashboard</h3>
+              <p class="company-benefit-desc">Track gig progress, communicate with freelancers, manage invoices and payments — all in one place.</p>
+            </div>
+          </div>
+
+          <!-- Post a Gig Form -->
+          <div id="post-gig" style="margin-top:4rem;">
+            <div class="text-center" data-aos>
+              <span class="section-label">📮 Get Started</span>
+              <h2 class="section-title">Post Your <span class="gradient-text">First Gig Free</span></h2>
+              <p class="section-desc">Describe your project and receive applications from qualified students within hours.</p>
+            </div>
+
+            <form class="post-form contact-form" data-aos>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="company-name">Company Name *</label>
+                  <input type="text" id="company-name" placeholder="e.g. Zomato, CRED" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Work Email *</label>
+                  <input type="email" id="contact-email" placeholder="you@company.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="gig-title">Gig Title *</label>
+                <input type="text" id="gig-title" placeholder="e.g. Design 20 Instagram Posts for our brand" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="gig-category">Category *</label>
+                  <select id="gig-category" required>
+                    <option value="">Select category</option>
+                    <option>Content Writing</option>
+                    <option>Graphic Design</option>
+                    <option>Web Development</option>
+                    <option>Social Media</option>
+                    <option>Data &amp; Research</option>
+                    <option>Video Editing</option>
+                    <option>Digital Marketing</option>
+                    <option>Translation</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="gig-budget">Budget (₹) *</label>
+                  <input type="text" id="gig-budget" placeholder="e.g. ₹5,000 or ₹10,000/month" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="gig-deadline">Project Deadline</label>
+                <input type="date" id="gig-deadline" />
+              </div>
+              <div class="form-group">
+                <label for="gig-desc">Project Description *</label>
+                <textarea id="gig-desc" placeholder="Describe the work, deliverables, skills required, and any specific requirements..." rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">🚀 Post Gig for Free →</button>
+              <p style="text-align:center;font-size:.8rem;color:var(--gray);margin-top:.75rem;">✅ Free to post · Receive applications in 2 hours · Pay only on approval</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="text-center" data-aos>
+          <span class="section-label">💳 Simple Pricing</span>
+          <h2 class="section-title">Plans for Every <span class="gradient-text">Stage</span></h2>
+          <p class="section-desc">Start free. Upgrade as you grow. No hidden fees, no surprises.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free -->
+          <div class="pricing-card" data-aos data-aos-delay="100">
+            <div class="pricing-title">Starter</div>
+            <p class="pricing-desc">Perfect for students just getting started</p>
+            <div class="pricing-price gradient-text">Free</div>
+            <p class="pricing-period">Forever free</p>
+            <ul class="pricing-features">
+              <li>Browse unlimited gigs</li>
+              <li>Apply to 5 gigs/month</li>
+              <li>Basic profile &amp; portfolio</li>
+              <li>Community support</li>
+              <li class="no">Priority applications</li>
+              <li class="no">Skill certifications</li>
+              <li class="no">Dedicated manager</li>
+            </ul>
+            <a href="#" class="btn btn-outline" style="width:100%;justify-content:center;">Get Started Free</a>
+          </div>
+
+          <!-- Pro -->
+          <div class="pricing-card featured" data-aos data-aos-delay="200">
+            <div class="pricing-badge">🔥 Most Popular</div>
+            <div class="pricing-title">Pro</div>
+            <p class="pricing-desc">For serious students ready to earn big</p>
+            <div class="pricing-price gradient-text">₹499 <span>/ month</span></div>
+            <p class="pricing-period">or ₹3,999/year (save 33%)</p>
+            <ul class="pricing-features">
+              <li>Browse unlimited gigs</li>
+              <li>Apply to unlimited gigs</li>
+              <li>Priority profile placement</li>
+              <li>Skill certifications (10+ courses)</li>
+              <li>Zero commission on first 10 gigs</li>
+              <li>WhatsApp job alerts</li>
+              <li class="no">Dedicated account manager</li>
+            </ul>
+            <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;">Start Pro Trial</a>
+          </div>
+
+          <!-- Enterprise (Companies) -->
+          <div class="pricing-card" data-aos data-aos-delay="300">
+            <div class="pricing-title">Company</div>
+            <p class="pricing-desc">For businesses hiring student talent</p>
+            <div class="pricing-price gradient-text">₹2,499 <span>/ month</span></div>
+            <p class="pricing-period">or ₹19,999/year (save 33%)</p>
+            <ul class="pricing-features">
+              <li>Post unlimited gigs</li>
+              <li>AI-powered talent matching</li>
+              <li>Access to 50,000+ students</li>
+              <li>Priority support 24/7</li>
+              <li>Analytics dashboard</li>
+              <li>NDA &amp; contracts included</li>
+              <li>Dedicated account manager</li>
+            </ul>
+            <a href="#post-gig" class="btn btn-outline" style="width:100%;justify-content:center;">Post First Gig Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="text-center" data-aos>
+          <span class="section-label">❓ FAQ</span>
+          <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              Is Funngro really free for students?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Yes! The Starter plan is completely free forever. You can browse gigs and apply to 5 per month at no cost. Upgrade to Pro to unlock unlimited applications and priority placement.</div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              How does payment work?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Once you complete a gig and it's approved by the company, payment is released to your Funngro wallet within 24 hours. You can withdraw to your bank account or UPI instantly. There's a 10% platform fee on Pro plan and 15% on the free plan.</div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Do I need prior experience to get gigs?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Not at all! Many gigs on Funngro are specifically designed for beginners. Companies post "Entry Level" gigs where your creativity matters more than your resume. Just build your profile, take a skill test, and start applying.</div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              How do companies verify their gigs are legitimate?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Every company posting on Funngro goes through our KYC verification process — including GST verification, company email authentication, and manual review by our trust &amp; safety team. We have a zero-tolerance policy for scams.</div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Can I do multiple gigs at once?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Absolutely! Many Funngro students juggle 3–5 gigs simultaneously. Our platform lets you track all active gigs, deadlines, and communications from one dashboard. Just make sure you can deliver quality work on time.</div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              What if the company doesn't like my work?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Every gig comes with a revision policy (usually 1–2 free revisions). If there's a dispute, our Funngro Resolution Team steps in to mediate fairly. We protect both student rights and company interests — we never side blindly with either party.</div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              I'm a company. How quickly can I find talent?
+              <div class="icon">+</div>
+            </div>
+            <div class="faq-answer">Most gigs receive 5–20 quality applications within 2 hours of posting. Our AI-powered matching instantly notifies relevant students. You can view profiles, portfolios, and ratings before selecting who you want to work with — usually within the same day.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-section">
+      <div class="container">
+        <div data-aos>
+          <h2 class="cta-title">Join the Funngro<br />Revolution Today</h2>
+          <p class="cta-desc">Students: start earning. Companies: start hiring. The future of student work starts here.</p>
+          <div class="cta-btns">
+            <a href="#" class="btn btn-white btn-lg">🎓 I'm a Student</a>
+            <a href="#post-gig" class="btn btn-lg" style="background:rgba(255,255,255,.15);color:white;border:2px solid rgba(255,255,255,.4);">🏢 I'm a Company</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html"><img src="images/logo.svg" alt="Funngro" width="150" height="34" loading="lazy" /></a>
+          <p>India's #1 student gig platform. Real projects, real money. Start earning today.</p>
+          <div class="footer-socials">
+            <div class="social-btn">📸</div><div class="social-btn">💼</div>
+            <div class="social-btn">🐦</div><div class="social-btn">▶️</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>For Students</h4>
+          <ul>
+            <li><a href="projects.html">Browse Gigs</a></li>
+            <li><a href="#">Create Profile</a></li>
+            <li><a href="#">Skill Tests</a></li>
+            <li><a href="#">Leaderboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Companies</h4>
+          <ul>
+            <li><a href="#post-gig">Post a Gig</a></li>
+            <li><a href="#">Find Talent</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">Enterprise</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Funngro</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Funngro Technologies Pvt. Ltd. All rights reserved.</p>
+        <p>Made with ❤️Shashikant{codershashi}</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="scrollTop" title="Back to top">↑</div>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

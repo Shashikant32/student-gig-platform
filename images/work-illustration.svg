@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="wg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="150" r="120" fill="url(#wg)" opacity="0.1"/>
+  <!-- Steps -->
+  <rect x="40" y="80" width="80" height="80" rx="16" fill="white" stroke="#f97316" stroke-width="2"/>
+  <text x="80" y="120" text-anchor="middle" font-size="28">📝</text>
+  <text x="80" y="148" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Register</text>
+  <line x1="120" y1="120" x2="160" y2="120" stroke="#f97316" stroke-width="2" stroke-dasharray="4,4"/>
+  <rect x="160" y="80" width="80" height="80" rx="16" fill="white" stroke="#7c3aed" stroke-width="2"/>
+  <text x="200" y="120" text-anchor="middle" font-size="28">🔍</text>
+  <text x="200" y="148" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Browse Gigs</text>
+  <line x1="240" y1="120" x2="280" y2="120" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,4"/>
+  <rect x="280" y="80" width="80" height="80" rx="16" fill="white" stroke="#10b981" stroke-width="2"/>
+  <text x="320" y="120" text-anchor="middle" font-size="28">💸</text>
+  <text x="320" y="148" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Get Paid</text>
+</svg>
