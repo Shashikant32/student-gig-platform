@@ -18,6 +18,9 @@ This project is a frontend implementation inspired by the Funngro platform, whic
 > **Disclaimer:** This project was created solely for educational and portfolio purposes. It is an independent implementation inspired by the original Funngro platform and is not affiliated with, endorsed by, or associated with Funngro.
 
 ---
+## 🚀 Live Demo
+
+🔗 **Live Website:**[https://shashikant32.github.io/student-gig-platform/]
 
 ## ✨ Features
 
